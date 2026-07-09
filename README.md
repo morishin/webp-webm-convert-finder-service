@@ -12,7 +12,10 @@ directly from the right-click menu — no app to open, no terminal required.
 - Shows a notification with each file's before → after size when done
 - Supports converting multiple selected files at once
 
+<img width="523" height="436" alt="スクリーンショット 2026-07-09 14 36 11" src="https://github.com/user-attachments/assets/cc4ecd1c-0519-478f-a540-fc2da5adcab1" /> <img width="452" height="311" alt="スクリーンショット 2026-07-09 14 36 28" src="https://github.com/user-attachments/assets/ffdc6acb-f981-4c7d-8416-257c1c9858dd" />
+
 ## Requirements
+
 
 `cwebp`, `gif2webp`, and `ffmpeg` must be installed somewhere on `PATH`.
 Finder runs Services in a shell that doesn't source `~/.zshrc` or
